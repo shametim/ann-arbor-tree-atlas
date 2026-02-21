@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ann Arbor Tree Atlas | Ann Arbor Street Trees Map</title>
+  <meta name="description" content="Interactive map of Ann Arbor's street-tree inventory. Explore all mapped tree sites, filter by genus and size, and find canopy gaps by viewing vacant planting locations." />
+  <meta name="theme-color" content="#dde3cf" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Tree Atlas" />
+  <link rel="canonical" href="https://ann-arbor-tree-atlas.pages.dev/" />
+  <meta property="og:title" content="Ann Arbor Tree Atlas" />
+  <meta property="og:description" content="Explore all mapped street-tree sites in Ann Arbor, including vacancy hot spots and filterable canopy data." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ann-arbor-tree-atlas.pages.dev/" />
+  <meta property="og:image" content="https://ann-arbor-tree-atlas.pages.dev/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ann Arbor Tree Atlas" />
+  <meta name="twitter:description" content="Interactive map for Ann Arbor street-tree data, including vacant planting locations and on-map filtering." />
+  <meta name="twitter:image" content="https://ann-arbor-tree-atlas.pages.dev/og-image.png" />
+  <meta name="twitter:image:alt" content="Ann Arbor Tree Atlas preview card" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet" />
+  <link href="./styles.css" rel="stylesheet" />
+</head>
+<body>
+  <main class="app" id="app-root">
+    <section class="side" id="controls-panel" aria-label="Map controls and stats">
+      <div class="side-scroll">
+        <header class="hero">
+          <p class="kicker">Interactive Explorer</p>
+          <h1>Ann Arbor Tree Atlas</h1>
+          <p>Browse all 59,716 mapped street-tree sites, including 4,609 vacant planting spots.</p>
+        </header>
+
+        <section class="panel controls">
+          <h2>Filters</h2>
+          <div class="control-grid">
+            <label>
+              Genus
+              <select id="genus-filter"></select>
+            </label>
+            <label>
+              DBH Bin (Trunk Diameter at Breast Height)
+              <select id="dbh-filter"></select>
+            </label>
+            <label>
+              Vacancy
+              <select id="vacancy-filter">
+                <option value="all">All sites</option>
+                <option value="live">Live trees only</option>
+                <option value="vacant">Vacant only</option>
+              </select>
+            </label>
+            <label>
+              Street Contains
+              <input id="street-filter" type="search" placeholder="e.g. Huron" />
+            </label>
+          </div>
+          <div class="button-row">
+            <button id="reset-filters" type="button">Reset Filters</button>
+            <button id="toggle-heat" type="button">Heatmap View</button>
+            <button id="fit-all" type="button">Zoom To City</button>
+          </div>
+        </section>
+
+        <section class="panel stats">
+          <h2>Selection Stats</h2>
+          <div class="metrics">
+            <div>
+              <span>Matching Sites</span>
+              <strong id="stat-count">0</strong>
+            </div>
+            <div>
+              <span>Vacant</span>
+              <strong id="stat-vacant">0</strong>
+            </div>
+            <div>
+              <span>Vacancy Rate</span>
+              <strong id="stat-vacancy-rate">0%</strong>
+            </div>
+            <div>
+              <span>Top Genus</span>
+              <strong id="stat-top-genus">-</strong>
+            </div>
+            <div>
+              <span>Streets Represented</span>
+              <strong id="stat-street-count">0</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel streets">
+          <h2>Top Streets In Current View</h2>
+          <ol id="street-list"></ol>
+        </section>
+
+        <section class="panel notes">
+          <h2>Map Tips</h2>
+          <ul>
+            <li>Click any point to inspect species, DBH class, and maintenance area.</li>
+            <li>Use vacancy mode + street filter to target canopy-gap corridors.</li>
+            <li>Heatmap mode highlights dense clusters when zoomed out.</li>
+          </ul>
+          <p id="source-note"></p>
+        </section>
+      </div>
+      <button id="close-controls" class="mobile-close-btn" type="button">See Trees</button>
+    </section>
+
+    <section class="map-wrap">
+      <div id="map"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <button id="open-controls" class="mobile-open-btn" type="button" aria-expanded="false" aria-controls="controls-panel">
+      <span class="mobile-open-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" focusable="false">
+          <path d="M3 5h18l-7 8v5l-4 2v-7z" fill="currentColor"></path>
+        </svg>
+      </span>
+      <span>Filter Map</span>
+    </button>
+  </main>
+  <div id="controls-backdrop" class="controls-backdrop" aria-hidden="true"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./data/trees-data.js"></script>
+  <script src="./assets/tree-images.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

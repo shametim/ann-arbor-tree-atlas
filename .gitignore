@@ -1,0 +1,23 @@
+# macOS / filesystem junk
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python envs/caches
+.venv/
+.venv-map/
+__pycache__/
+*.pyc
+
+# Test/verification screenshots
+/testing-pngs/*.png
+
+# Data JSON files
+/web-ui/data/*.json
+/automation/*.json

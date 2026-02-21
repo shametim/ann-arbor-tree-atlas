@@ -1,0 +1,399 @@
+{
+  "count": 94,
+  "misses": [
+    "Cypress",
+    "Filbert",
+    "Smoketree",
+    "Spruce",
+    "Sugarberry",
+    "Sweetgum",
+    "SycamorePlanetree",
+    "Tuliptree",
+    "TupeloBlackgum",
+    "Unassigned",
+    "Wahoo",
+    "Walnut",
+    "Willow",
+    "Witchhazel",
+    "Yellowhorn",
+    "Yellowwood"
+  ],
+  "sources": {
+    "Alder": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/20120904Alnus_glutinosa01.jpg/330px-20120904Alnus_glutinosa01.jpg",
+      "title": "Alder"
+    },
+    "AppleCrabapple": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Purple_prince_crabapple_tree.JPG/330px-Purple_prince_crabapple_tree.JPG",
+      "title": "Malus"
+    },
+    "Apricot": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/330px-Apricot_and_cross_section.jpg",
+      "title": "Apricot"
+    },
+    "Arborvitae": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Thuja_occidentalis.jpg/330px-Thuja_occidentalis.jpg",
+      "title": "Thuja occidentalis"
+    },
+    "Ash": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fraxinus_ornus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-062.jpg/330px-Fraxinus_ornus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-062.jpg",
+      "title": "Fraxinus"
+    },
+    "Aspen": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Snowbowlaspens.jpg/330px-Snowbowlaspens.jpg",
+      "title": "Aspen"
+    },
+    "Baldcypress": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Taxodium_distichum_NRCSMS01010.jpg/330px-Taxodium_distichum_NRCSMS01010.jpg",
+      "title": "Taxodium distichum"
+    },
+    "Beech": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Beech-tree.JPG/330px-Beech-tree.JPG",
+      "title": "Beech"
+    },
+    "Birch": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Betula_pendula_001.jpg/330px-Betula_pendula_001.jpg",
+      "title": "Birch"
+    },
+    "Buckeye": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Aesculus_hippocastanum.001_-_Culleredo.jpg/330px-Aesculus_hippocastanum.001_-_Culleredo.jpg",
+      "title": "Aesculus"
+    },
+    "Catalpa": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cataspec.jpg",
+      "title": "Catalpa"
+    },
+    "Cedar": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/9/98/The_Cedar_Tree.png",
+      "title": "The Cedar Tree"
+    },
+    "Cherry": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Cherry_season_%2848216568227%29.jpg/330px-Cherry_season_%2848216568227%29.jpg",
+      "title": "Cherry"
+    },
+    "Chestnut": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ch%C3%A2taignier_120807_1.jpg/330px-Ch%C3%A2taignier_120807_1.jpg",
+      "title": "Chestnut"
+    },
+    "Chokecherry": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Prunus_virginiana_flowers.jpg/330px-Prunus_virginiana_flowers.jpg",
+      "title": "Prunus virginiana"
+    },
+    "Coffeetree": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Gymnocladus_dioicus_JPG1a.jpg/330px-Gymnocladus_dioicus_JPG1a.jpg",
+      "title": "Kentucky coffeetree"
+    },
+    "Corktree": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Phellodendron_amurense_Morton.jpg/330px-Phellodendron_amurense_Morton.jpg",
+      "title": "Phellodendron amurense"
+    },
+    "Cypress": {
+      "source": "generated-fallback",
+      "title": null
+    },
+    "Dawn-redwood": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Metasequoia_glyptostroboides_in_Forest_park_of_Aichi_Prefecture.jpg/330px-Metasequoia_glyptostroboides_in_Forest_park_of_Aichi_Prefecture.jpg",
+      "title": "Metasequoia glyptostroboides"
+    },
+    "Dogwood": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bgbo_cornus_kousa_var_chinensis_ies.jpg/330px-Bgbo_cornus_kousa_var_chinensis_ies.jpg",
+      "title": "Cornus"
+    },
+    "Douglas-fir": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Pseudotsuga_menziesii_4584.JPG/330px-Pseudotsuga_menziesii_4584.JPG",
+      "title": "Douglas fir"
+    },
+    "Elm": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/East_Coker_elm%2C_2.jpg/330px-East_Coker_elm%2C_2.jpg",
+      "title": "Elm"
+    },
+    "Falsecypress": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sawara.jpg",
+      "title": "Chamaecyparis"
+    },
+    "Fig": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Sycomoros_old.jpg/330px-Sycomoros_old.jpg",
+      "title": "Ficus"
+    },
+    "Filbert": {
+      "source": "generated-fallback",
+      "title": null
+    },
+    "Fir": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Abies_koreana_%28szyszki%29.JPG/330px-Abies_koreana_%28szyszki%29.JPG",
+      "title": "Fir"
+    },
+    "Fringetree": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chionanthus_virginicus_Arkansas.jpg/330px-Chionanthus_virginicus_Arkansas.jpg",
+      "title": "Chionanthus virginicus"
+    },
+    "Ginkgo": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/GINKGOBAUM-2.jpg/330px-GINKGOBAUM-2.jpg",
+      "title": "Ginkgo biloba"
+    },
+    "Goldenchain": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Laburnum_anagyroides2.jpg/330px-Laburnum_anagyroides2.jpg",
+      "title": "Laburnum"
+    },
+    "Goldenrain": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/%28MHNT%29_Koelreuteria_paniculata_-Leaves_and_inflorescences_-_Palais_Niel.jpg/330px-%28MHNT%29_Koelreuteria_paniculata_-Leaves_and_inflorescences_-_Palais_Niel.jpg",
+      "title": "Koelreuteria paniculata"
+    },
+    "Hackberry": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Celtis_sinensis3.jpg/330px-Celtis_sinensis3.jpg",
+      "title": "Celtis"
+    },
+    "Hawthorn": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/7/78/Under_the_Hawthorn_Tree_Film_Poster.jpg",
+      "title": "Under the Hawthorn Tree (film)"
+    },
+    "Hawthorn/buckthorn": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Nieder%C3%A4lpele_3.JPG/330px-Nieder%C3%A4lpele_3.JPG",
+      "title": "List of indigenous trees and shrubs of Lithuania"
+    },
+    "Hemlock": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tsuga_canadensis_PAN_2.JPG/330px-Tsuga_canadensis_PAN_2.JPG",
+      "title": "Tsuga"
+    },
+    "Hickory": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Carya_Morton_29-U-10.jpg/330px-Carya_Morton_29-U-10.jpg",
+      "title": "Hickory"
+    },
+    "Holly": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg/330px-Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg",
+      "title": "Holly"
+    },
+    "Honeylocust": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Gleditsia_triacanthos_%28Honeylocust%29_%2838246396371%29.jpg/330px-Gleditsia_triacanthos_%28Honeylocust%29_%2838246396371%29.jpg",
+      "title": "Honey locust"
+    },
+    "Honeysuckle": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Honeysuckle_Weeks.jpg/330px-Honeysuckle_Weeks.jpg",
+      "title": "Honeysuckle Weeks"
+    },
+    "Hophornbeam": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ostrya_virginiana_2.jpg/330px-Ostrya_virginiana_2.jpg",
+      "title": "Ostrya virginiana"
+    },
+    "Hornbeam": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg/330px-Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg",
+      "title": "Carpinus betulus"
+    },
+    "Horsechestnut": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Illustration_Aesculus_hippocastanum0_clean.jpg/330px-Illustration_Aesculus_hippocastanum0_clean.jpg",
+      "title": "Aesculus hippocastanum"
+    },
+    "Japanese-cedar": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Cryptomeria_japonica_SZ124.png/330px-Cryptomeria_japonica_SZ124.png",
+      "title": "Cryptomeria"
+    },
+    "Juniper": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Louis-rhead-the-juniper-tree-grimms-fairy-tales-1917.jpg/330px-Louis-rhead-the-juniper-tree-grimms-fairy-tales-1917.jpg",
+      "title": "The Juniper Tree (fairy tale)"
+    },
+    "Katsura": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cercidiphyllum_japonicum.jpg",
+      "title": "Cercidiphyllum"
+    },
+    "Larch": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Larix_decidua_Aletschwald.jpg/330px-Larix_decidua_Aletschwald.jpg",
+      "title": "Larch"
+    },
+    "Lilac": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Stockholm-lilac.jpg/330px-Stockholm-lilac.jpg",
+      "title": "Syringa"
+    },
+    "Linden": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Kristinas_lind_2013.jpg/330px-Kristinas_lind_2013.jpg",
+      "title": "Tilia"
+    },
+    "Locust": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Locusta-migratoria-wanderheuschrecke.jpg/330px-Locusta-migratoria-wanderheuschrecke.jpg",
+      "title": "Locust"
+    },
+    "Maackia": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Maackia_amurensis.jpg/330px-Maackia_amurensis.jpg",
+      "title": "Maackia amurensis"
+    },
+    "Magnolia": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Magnolia_sieboldii_flower_1.jpg/330px-Magnolia_sieboldii_flower_1.jpg",
+      "title": "Magnolia"
+    },
+    "Maple": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Acer_pseudoplatanus_002.jpg/330px-Acer_pseudoplatanus_002.jpg",
+      "title": "Maple"
+    },
+    "Mesquite": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mezquites_en_Jes%C3%BAs_Mar%C3%ADa%2C_Aguascalientes_08.jpg/330px-Mezquites_en_Jes%C3%BAs_Mar%C3%ADa%2C_Aguascalientes_08.jpg",
+      "title": "Mesquite"
+    },
+    "Mountainash": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Sorbus_aucuparia_aka_rowan.jpg/330px-Sorbus_aucuparia_aka_rowan.jpg",
+      "title": "Sorbus"
+    },
+    "Mulberry": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Morus_alba_FrJPG.jpg/330px-Morus_alba_FrJPG.jpg",
+      "title": "Morus (plant)"
+    },
+    "Oak": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Quercus_robur.jpg/330px-Quercus_robur.jpg",
+      "title": "Oak"
+    },
+    "Osage-orange": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Maclura_pomifera2.jpg/330px-Maclura_pomifera2.jpg",
+      "title": "Maclura pomifera"
+    },
+    "Other": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Usamljeni_jasen_-_panoramio_%28cropped%29.jpg/330px-Usamljeni_jasen_-_panoramio_%28cropped%29.jpg",
+      "title": "Tree"
+    },
+    "PawPaw": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Asimina_triloba3.jpg/330px-Asimina_triloba3.jpg",
+      "title": "Asimina triloba"
+    },
+    "Peach": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Illustration_Prunus_persica_clean_no_descr.jpg/330px-Illustration_Prunus_persica_clean_no_descr.jpg",
+      "title": "Peach"
+    },
+    "Pear": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/330px-Pears.jpg",
+      "title": "Pear"
+    },
+    "Pecan": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Carya_illinoinensis.jpg/330px-Carya_illinoinensis.jpg",
+      "title": "Pecan"
+    },
+    "Persimmon": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Fuyu_persimmon_fruits%2C_one_cut_open.jpg/330px-Fuyu_persimmon_fruits%2C_one_cut_open.jpg",
+      "title": "Persimmon"
+    },
+    "Pine": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Pinus_jeffreyi_at_Lassen_Volcanic_National_Park.jpg/330px-Pinus_jeffreyi_at_Lassen_Volcanic_National_Park.jpg",
+      "title": "Pine"
+    },
+    "Plum": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Plums_African_Rose_-_whole%2C_halved_and_slice.jpg/330px-Plums_African_Rose_-_whole%2C_halved_and_slice.jpg",
+      "title": "Plum"
+    },
+    "Poplar/cottonwood": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Peuplier_delto%C3%AFde_feuillage.jpg/330px-Peuplier_delto%C3%AFde_feuillage.jpg",
+      "title": "Populus deltoides"
+    },
+    "PoplarCottonwood": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Peuplier_delto%C3%AFde_feuillage.jpg/330px-Peuplier_delto%C3%AFde_feuillage.jpg",
+      "title": "Populus deltoides"
+    },
+    "Quince": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Pancrace_Bessa00.jpg/330px-Pancrace_Bessa00.jpg",
+      "title": "Quince"
+    },
+    "Redbud": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/RedbudOhio02.jpg/330px-RedbudOhio02.jpg",
+      "title": "Cercis canadensis"
+    },
+    "Rubbertree": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Castilla_elastica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-174.jpg/330px-Castilla_elastica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-174.jpg",
+      "title": "Castilla elastica"
+    },
+    "Salt Cedar": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lone_Cedar_Tree_monument_-_Salt_Lake_City%2C_Utah_-_4_July_2020.jpg/330px-Lone_Cedar_Tree_monument_-_Salt_Lake_City%2C_Utah_-_4_July_2020.jpg",
+      "title": "Lone Cedar Tree"
+    },
+    "Sassafras": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Sassafras_randaiense.jpg/330px-Sassafras_randaiense.jpg",
+      "title": "Sassafras randaiense"
+    },
+    "Serviceberry": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Amelanchier_grandiflora2.jpg/330px-Amelanchier_grandiflora2.jpg",
+      "title": "Amelanchier"
+    },
+    "Silverbell": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Halesia_carolina0.jpg/330px-Halesia_carolina0.jpg",
+      "title": "Halesia"
+    },
+    "Smoketree": {
+      "source": "generated-fallback",
+      "title": "Smoke tree"
+    },
+    "Spruce": {
+      "source": "generated-fallback",
+      "title": "Spruce"
+    },
+    "Stump": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Tree_stump1_30u06.JPG/330px-Tree_stump1_30u06.JPG",
+      "title": "Tree stump"
+    },
+    "Sugarberry": {
+      "source": "generated-fallback",
+      "title": "Celtis laevigata"
+    },
+    "Sumac": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/SumacFruit.JPG/330px-SumacFruit.JPG",
+      "title": "Sumac"
+    },
+    "Sweetgum": {
+      "source": "generated-fallback",
+      "title": "Liquidambar styraciflua"
+    },
+    "SycamorePlanetree": {
+      "source": "generated-fallback",
+      "title": "Platanus"
+    },
+    "Tree-of-heaven": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Yggdrasil.jpg/330px-Yggdrasil.jpg",
+      "title": "Tree of life"
+    },
+    "Tuliptree": {
+      "source": "generated-fallback",
+      "title": "Liriodendron tulipifera"
+    },
+    "TupeloBlackgum": {
+      "source": "generated-fallback",
+      "title": "Nyssa sylvatica"
+    },
+    "Unassigned": {
+      "source": "generated-fallback",
+      "title": "Arbutus unedo"
+    },
+    "Unknown": {
+      "source": "generated-placeholder",
+      "title": "Unknown"
+    },
+    "Vacant": {
+      "source": "generated-placeholder",
+      "title": "Vacant"
+    },
+    "Wahoo": {
+      "source": "generated-fallback",
+      "title": "Leucaena retusa"
+    },
+    "Walnut": {
+      "source": "generated-fallback",
+      "title": "Juglans"
+    },
+    "Willow": {
+      "source": "generated-fallback",
+      "title": "Willow"
+    },
+    "Witchhazel": {
+      "source": "generated-fallback",
+      "title": "Witch-hazel"
+    },
+    "Yellowhorn": {
+      "source": "generated-fallback",
+      "title": "Xanthoceras"
+    },
+    "Yellowwood": {
+      "source": "generated-fallback",
+      "title": "Cladrastis kentukea"
+    },
+    "Yew": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Taxus_baccata_MHNT.jpg/330px-Taxus_baccata_MHNT.jpg",
+      "title": "Taxus baccata"
+    },
+    "Zelkova": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Zelkova_serrata6.jpg/330px-Zelkova_serrata6.jpg",
+      "title": "Zelkova"
+    }
+  }
+}

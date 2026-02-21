@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ann Arbor Tree Atlas icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf5e3"/>
+      <stop offset="100%" stop-color="#cadcb7"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f9a61"/>
+      <stop offset="100%" stop-color="#2f7f4b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="url(#bg)"/>
+  <path d="M64 22c-18 0-32 13-32 30 0 14 9 25 22 29v17h20V81c13-4 22-15 22-29 0-17-14-30-32-30z" fill="url(#leaf)"/>
+  <rect x="58" y="92" width="12" height="20" rx="5" fill="#8b623e"/>
+  <circle cx="86" cy="41" r="6" fill="#d6713a"/>
+</svg>
